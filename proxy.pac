@@ -53,8 +53,7 @@ var proxyDomains = {
   // Video, social networks, messengers and entertainment
   "youtube.com":1, "youtu.be":1, "youtube-nocookie.com":1,
   "googlevideo.com":1, "ytimg.com":1, "youtubei.googleapis.com":1,
-  "discord.com":1, "discord.gg":1, "discordapp.com":1,
-  "discordapp.net":1, "instagram.com":1, "cdninstagram.com":1,
+  "instagram.com":1, "cdninstagram.com":1,
   "facebook.com":1, "fbcdn.net":1, "threads.net":1,
   "twitter.com":1, "x.com":1, "twimg.com":1, "t.co":1,
   "reddit.com":1, "redd.it":1, "redditmedia.com":1,
