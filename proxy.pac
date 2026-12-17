@@ -63,7 +63,7 @@ var proxyDomains = {
   "linkedin.com":1, "licdn.com":1, "medium.com":1,
   "substack.com":1, "patreon.com":1, "notion.so":1,
   "notion.site":1, "figma.com":1, "canva.com":1,
-  "steamcommunity.com":1, "whatsapp.com":1, "whatsapp.net":1,
+  "whatsapp.com":1, "whatsapp.net":1,
   "netflix.com":1, "nflxvideo.net":1
 };
 
