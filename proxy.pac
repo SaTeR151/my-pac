@@ -74,6 +74,8 @@ var myProxyDomains = {
   "rustcases.com":1,
   "www.releases.com":1,
   "steamdb.info":1,
+  "rustcases.com":1,
+  "rstlgn.com":1,
   "rutracker.org":1
 };
 // ===============================================
